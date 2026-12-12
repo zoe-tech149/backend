@@ -1,6 +1,4 @@
-# continue
+# range() function
 
-for i in range(1, 101):
-  if i % 3 == 0:
-    continue
+for i in range(5):
   print(i)
