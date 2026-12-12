@@ -1,4 +1,4 @@
 # range() function
 
-for i in range(10, 0, -2):
+for i in range(20, 8, -2):
   print(i)
