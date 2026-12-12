@@ -1,12 +1,6 @@
-num1 = int(input())
-num2 = int(input())
+# continue
 
-for num in range(num1, num2):
-  if num % 2 == 0 and num > 5:
-    print(f"First even number greater than 5: {num}")
-    break
-
-for num in range(num1, num2):
-  if num % 7 == 0:
-    print(f"First number divisible by 7: {num}")
-    break
+for i in range(3, 9):
+  if i == 5:
+    continue
+  print(i)
