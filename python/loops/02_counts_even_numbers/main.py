@@ -6,5 +6,3 @@ for i in range(10, 51):
     print(f"Even number: {i}")
 
 print(f"Number of even numbers:{count_even}")
-
-    
