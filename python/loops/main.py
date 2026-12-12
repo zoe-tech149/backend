@@ -1,6 +1,6 @@
 # continue
 
-for i in range(1, 5):
-  if i == 3:
+for i in range(1, 21):
+  if i % 2 == 1:
     continue
   print(i)
