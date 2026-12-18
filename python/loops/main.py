@@ -1,4 +1,6 @@
 # range() function
 
-for i in range(20, 8, -2):
-  print(i)
+start = int(input())
+end = int(input())
+step = int(input())
+
