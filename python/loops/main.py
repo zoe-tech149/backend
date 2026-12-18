@@ -1,8 +1,9 @@
 # range() function
 
-start = int(input())
-end = int(input())
-step = int(input())
+print("Numbers divisible by 4 between 30-80:")
+for i in range(30, 81):
+  if i % 4 == 0:
+    print(i)
 
-for i in range(start, end, step):
-  print(i)
+print()  
+
