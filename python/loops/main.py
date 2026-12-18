@@ -21,6 +21,12 @@ for i in range(50, 11, -1):
 
 print()
 
+print("Product of numbers divisible by 3 (1-30):")
+for i in range(3, 31, 3):
+  print(i)
+
+
+
 
 
 
