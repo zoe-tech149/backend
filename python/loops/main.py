@@ -14,3 +14,14 @@ for i in range(15, 30):
 
 print()  
 
+print("Counting backwards, divisible by 5:")
+for i in range(50, 11, -1):
+  if i % 5 == 0:
+    print(i)
+
+print()
+
+
+
+
+
